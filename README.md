@@ -1,6 +1,6 @@
 # Tribute Page — Dr. Norman Borlaug
 
-A tribute page honouring Dr. Norman Borlaug, the agronomist credited with saving over a billion lives through his work on high-yield, disease-resistant wheat. Built with pure HTML and CSS — dark theme, glowing animations, no JavaScript.
+A tribute page honouring Dr. Norman Borlaug, the agronomist credited with saving over a billion lives through his work on high-yield, disease-resistant wheat. Built with pure HTML and CSS - dark theme, glowing animations, no JavaScript.
 
 ---
 
@@ -77,7 +77,7 @@ This was the freeCodeCamp Responsive Web Design tribute page project. I used it 
 Key things practised:
 
 - CSS custom properties (`--accent-color`, `--bg-color`) for a consistent dark theme across all elements
-- Layered `@keyframes` animations — `fadeIn` on the body, `glow` on text elements, `pulse` on the image — all running independently without interfering
+- Layered `@keyframes` animations - `fadeIn` on the body, `glow` on text elements, `pulse` on the image - all running independently without interfering
 - `::before` pseudo-elements to create styled, animated bullet points without touching the HTML
 - `text-shadow` for glow effects on both static elements and `:hover`/`:focus` states
 - `figcaption` for accessible image captioning
